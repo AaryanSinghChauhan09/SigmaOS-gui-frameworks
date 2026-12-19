@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gui-frameworks-maintenance
-description: Maintain SigmaOS-gui-frameworks (sigmaos): GUI frameworks detector — GTK/Qt/SDL/GLFW via pkg-config.
+description: "Maintain SigmaOS-gui-frameworks (sigmaos): GUI frameworks detector — GTK/Qt/SDL/GLFW via pkg-config."
 ---
 
 # SigmaOS-gui-frameworks Maintenance & Parity Skill
