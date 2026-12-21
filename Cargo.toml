@@ -3,7 +3,7 @@ name = "sigmaos-gui-frameworks"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "GUI frameworks detector â GTK/Qt/SDL/GLFW via pkg-config."
+description = "GUI frameworks detector — GTK/Qt/SDL/GLFW via pkg-config."
 [[bin]]
 name = "sigmaos-gui-frameworks"
 path = "src/main.rs"
