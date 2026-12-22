@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  gui_frameworks_info
+- Provides:  `gui_frameworks_info`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
