@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-gui-frameworks (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-gui-frameworks (sigmaos, Shell).
 ---
 
 # SigmaOS-gui-frameworks — Debian & Linux Mint Parity Skill
